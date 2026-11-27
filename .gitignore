@@ -1,0 +1,79 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+jspm_packages/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.env
+serviceAccountKey.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+.secrets/
+
+# Builds
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.turbo/
+.vercel/
+.cache/
+.parcel-cache/
+.expo/
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos temporários / runtime
+*.pid
+*.seed
+*.tmp
+*.temp
+*.tsbuildinfo
+.eslintcache
+
+# Docker local
+docker-compose.override.yml
+
+# Firebase local
+.firebase/
+firebase-debug.log*
+.firebaserc
+
+# Graphify
+graphify-out/
+
+# IDE / editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Claude Code (config local)
+.claude/settings.local.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
